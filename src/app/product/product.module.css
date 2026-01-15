@@ -1,0 +1,213 @@
+/* ===============================
+   Container (Luxury Card)
+================================ */
+.container {
+    max-width: 1180px;
+    margin: 4rem auto;
+    padding: 3.5rem;
+    background:
+        linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    border-radius: 22px;
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    box-shadow:
+        0 30px 60px rgba(0, 0, 0, 0.10),
+        0 8px 16px rgba(0, 0, 0, 0.05);
+    backdrop-filter: blur(8px);
+    animation: luxuryIn 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes luxuryIn {
+    from {
+        opacity: 0;
+        transform: translateY(32px) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* ===============================
+   Title
+================================ */
+.title {
+    font-size: 2.1rem;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    color: #0f172a;
+    margin-bottom: 2.75rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+/* ===============================
+   Form Elements (Premium Feel)
+================================ */
+.formGroup {
+    margin-bottom: 2rem;
+}
+
+.label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #64748b;
+    margin-bottom: 0.45rem;
+}
+
+.input,
+.textarea {
+    width: 100%;
+    padding: 0.9rem 1.1rem;
+    font-size: 0.95rem;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    background: linear-gradient(180deg, #ffffff, #f8fafc);
+    transition: all 0.25s ease;
+}
+
+.input:hover,
+.textarea:hover {
+    border-color: #c7d2fe;
+}
+
+.input:focus,
+.textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow:
+        0 0 0 4px rgba(37, 99, 235, 0.12),
+        0 6px 20px rgba(37, 99, 235, 0.15);
+}
+
+.textarea {
+    min-height: 140px;
+}
+
+.errorText {
+    margin-top: 0.4rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #dc2626;
+}
+
+/* ===============================
+   Buttons (Luxury Motion)
+================================ */
+.btn {
+    padding: 0.7rem 1.6rem;
+    font-size: 0.95rem;
+    font-weight: 700;
+    border-radius: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    cursor: pointer;
+    border: none;
+    transition: all 0.25s ease;
+}
+
+.btn:active {
+    transform: scale(0.96);
+}
+
+/* Primary */
+.btnPrimary {
+    background:
+        linear-gradient(135deg, #1d4ed8, #2563eb);
+    color: #ffffff;
+    box-shadow:
+        0 12px 28px rgba(37, 99, 235, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.btnPrimary:hover {
+    transform: translateY(-3px);
+    box-shadow:
+        0 18px 40px rgba(37, 99, 235, 0.55);
+}
+
+/* Success */
+.btnSuccess {
+    background:
+        linear-gradient(135deg, #059669, #10b981);
+    color: #ffffff;
+    box-shadow:
+        0 10px 24px rgba(16, 185, 129, 0.45);
+}
+
+.btnSuccess:hover {
+    transform: translateY(-3px);
+}
+
+/* Secondary */
+.btnSecondary {
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid #e2e8f0;
+    color: #0f172a;
+    margin-left: 0.6rem;
+}
+
+.btnSecondary:hover {
+    background: #ffffff;
+    border-color: #cbd5f5;
+}
+
+/* Danger */
+.btnDanger {
+    background: #fff1f2;
+    color: #be123c;
+}
+
+.btnDanger:hover {
+    background: #ffe4e6;
+}
+
+/* ===============================
+   Table (Enterprise Style)
+================================ */
+.table {
+    width: 100%;
+    margin-top: 2rem;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.th {
+    background:
+        linear-gradient(180deg, #f8fafc, #f1f5f9);
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #64748b;
+    padding: 1.1rem 1.4rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.td {
+    padding: 1.2rem 1.4rem;
+    font-size: 0.95rem;
+    color: #0f172a;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.tr {
+    transition: background 0.18s ease;
+}
+
+.tr:hover {
+    background:
+        linear-gradient(90deg, #f8fafc, #ffffff);
+}
+
+.tr:last-child .td {
+    border-bottom: none;
+}
